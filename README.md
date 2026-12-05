@@ -2,6 +2,8 @@
 
 CISC7204 Assignment 02 · Portfolio adaptation by **WANG HAOYU** of the analysis supporting the revised Pair02 proposal. Assignment 01 describes the broad trajectory. This follow-up evaluates recovery using a fixed 2019 reference and tests how the selected time window affects the estimated seasonal pattern.
 
+The [Assignment 02 coursework folder](https://github.com/MC644384WANGHAOYU/CISC7204-MC644384-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC644384) includes work from all five Moodle modules, the Dash projects, and the Macao visitor-arrivals notebook and data submitted with the revised pair proposal.
+
 ## Research question
 
 How closely did the most recent observations approach the corresponding months of 2019, and how much does the disruption change historical estimates of a typical calendar month?
